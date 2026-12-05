@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Bennett | FB</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#home"><span class="mark">FB</span></a>
+  <button class="icon" id="searchBtn" aria-label="Search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg></button>
+  <input id="search" type="search" placeholder="Search stalls..." aria-label="Search">
+  <nav class="main-nav">
+    <a href="#stalls">Stalls &#8964;</a>
+    <a href="#food-trucks">Food Trucks &#8964;</a>
+    <a href="#restaurants">Restaurants &#8964;</a>
+    <a href="#gobble">Gobble &#8964;</a>
+  </nav>
+  <div class="actions">
+    
+    <button class="icon" aria-label="Notifications"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17v-6a6 6 0 0 1 12 0v6l2 2H4z"/><path d="M10 21h4"/></svg></button>
+    <a class="avatar" id="avatar" href="#login" title="Log in">S</a>
+  </div>
+</header>
+
+<div class="page" id="home">
+
+<nav class="sub-nav">
+  <a href="#">Pizza</a><a href="#">Burgers</a><a href="#">Subs</a><a href="#">Chinese</a>
+  <a href="#">South Indian</a><a href="#">Desserts</a><a href="#">Beverages</a><a href="#">Snacks</a><a href="#">Stalls</a>
+</nav>
+
+<section class="sales">
+  <span class="pill"><i></i>Sales</span>
+  <div class="slider">
+    <div class="slides" id="slides">
+      <article class="slide dominos">
+        <div class="text">
+          <span class="tag">&#9679; Live Sale</span>
+          <h2>FB x Domino's</h2>
+          <p>Medium pizzas from &#8377;99 and a free garlic bread on orders above &#8377;499.</p>
+          <a class="btn" href="#" data-link="dominosTakeaway">Grab Deal &rarr;</a>
+        </div>
+        <img class="poster" data-photo="pizza" data-n="60" alt="Domino's offer poster">
+      </article>
+      <article class="slide subway">
+        <div class="text">
+          <span class="tag">&#9679; Live Sale</span>
+          <h2>FB x Subway</h2>
+          <p>Footlong at the price of a 6-inch every Tuesday, plus a free cookie with any combo.</p>
+          <a class="btn" href="#" data-link="subwayOffers">Grab Deal &rarr;</a>
+        </div>
+        <img class="poster" data-photo="sandwich" data-n="61" alt="Subway offer poster">
+      </article>
+      <article class="slide fb">
+        <div class="text">
+          <span class="tag">&#9679; Campus Special</span>
+          <h2>FB Combo Fest</h2>
+          <p>Student combos starting at &#8377;79 across all campus stalls.</p>
+          <a class="btn" href="#">Explore &rarr;</a>
+        </div>
+        <img class="poster" data-photo="food,meal" data-n="62" alt="FB combo poster">
+      </article>
+    </div>
+    <div class="dots" id="dots"></div>
+  </div>
+</section>
+
+<section class="block">
+  <div class="block-head"><h2>Stalls</h2><a class="viewall" href="#stalls">View All</a></div>
+  <div class="cards">
+    <a class="card" href="#"><div class="thumb"><img data-photo="momos" data-n="70" alt="Momo Corner"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.8</span></div><h3>Momo Corner</h3><p>Steamed &amp; fried momos</p></a>
+    <a class="card" href="#"><div class="thumb"><img data-photo="tea" data-n="71" alt="Chai and Maggi Point"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.7</span></div><h3>Chai &amp; Maggi Point</h3><p>Evening snacks</p></a>
+    <a class="card" href="#"><div class="thumb"><img data-photo="wrap" data-n="72" alt="Roll Junction"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.6</span></div><h3>Roll Junction</h3><p>Kathi rolls &amp; wraps</p></a>
+  </div>
+</section>
+
+</div>
+<div class="page" id="stalls" hidden>
+<section class="hero"><h1>Stalls</h1><p>Quick snacks and drinks from stalls around campus.</p></section>
+<main class="block"><div class="cards"><a class="card" href="#"><div class="thumb"><img data-photo="momos" data-n="1" alt="Momo Corner"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.8</span></div><h3>Momo Corner</h3><p>Steamed & fried momos</p></a><a class="card" href="#"><div class="thumb"><img data-photo="tea" data-n="2" alt="Chai & Maggi Point"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.7</span></div><h3>Chai & Maggi Point</h3><p>Evening snacks</p></a><a class="card" href="#"><div class="thumb"><img data-photo="wrap" data-n="3" alt="Roll Junction"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.6</span></div><h3>Roll Junction</h3><p>Kathi rolls & wraps</p></a><a class="card" href="#"><div class="thumb"><img data-photo="juice" data-n="4" alt="Juice Bar"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.5</span></div><h3>Juice Bar</h3><p>Fresh juices & shakes</p></a><a class="card" href="#"><div class="thumb"><img data-photo="chaat" data-n="5" alt="Chaat Gali"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.7</span></div><h3>Chaat Gali</h3><p>Pani puri, bhel & papdi chaat</p></a><a class="card" href="#"><div class="thumb"><img data-photo="sandwich" data-n="6" alt="Sandwich Stop"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.4</span></div><h3>Sandwich Stop</h3><p>Grilled & club sandwiches</p></a><a class="card" href="#"><div class="thumb"><img data-photo="waffle" data-n="7" alt="Waffle Wagon"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.6</span></div><h3>Waffle Wagon</h3><p>Waffles & ice cream</p></a><a class="card" href="#"><div class="thumb"><img data-photo="paratha" data-n="8" alt="Paratha Point"><span class="live">OPEN NOW</span><span class="rate">&#9733; 4.5</span></div><h3>Paratha Point</h3><p>Stuffed parathas with curd</p></a></div></main>
+</div>
+<div class="page" id="food-trucks" hidden>
+<section class="hero"><h1>Food Trucks</h1><p>Nine food trucks parked on campus. Click a truck to see its menu.</p></section>
+<main class="block"><div class="cards"><a class="card" href="#" data-truck="The Momo Box"><div class="thumb"><img data-photo="momos" data-n="9" alt="The Momo Box"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.8</span></div><h3>The Momo Box</h3><p>Momos with spicy dips</p></a><a class="card" href="#" data-truck="The Chatpata Affair"><div class="thumb"><img data-photo="chaat" data-n="10" alt="The Chatpata Affair"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.7</span></div><h3>The Chatpata Affair</h3><p>Street-style chaat</p></a><a class="card" href="#" data-truck="The Ko by's"><div class="thumb"><img data-photo="fried,chicken" data-n="11" alt="The Ko by's"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.5</span></div><h3>The Ko by's</h3><p>Campus favourite bites</p></a><a class="card" href="#" data-truck="The Coffee Vault"><div class="thumb"><img data-photo="coffee" data-n="12" alt="The Coffee Vault"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.9</span></div><h3>The Coffee Vault</h3><p>Hot & cold coffee</p></a><a class="card" href="#" data-truck="Eggspert"><div class="thumb"><img data-photo="omelette" data-n="13" alt="Eggspert"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.6</span></div><h3>Eggspert</h3><p>Egg rolls, omelettes & more</p></a><a class="card" href="#" data-truck="Ovenly Gusto Pizza"><div class="thumb"><img data-photo="pizza" data-n="14" alt="Ovenly Gusto Pizza"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.7</span></div><h3>Ovenly Gusto Pizza</h3><p>Fresh oven-baked pizza</p></a><a class="card" href="#" data-truck="BBF"><div class="thumb"><img data-photo="burger" data-n="15" alt="BBF"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.4</span></div><h3>BBF</h3><p>Fast bites on campus</p></a><a class="card" href="#" data-truck="B2B"><div class="thumb"><img data-photo="sandwich" data-n="16" alt="B2B"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.5</span></div><h3>B2B</h3><p>Quick bites & combos</p></a><a class="card" href="#" data-truck="Burrito Bro"><div class="thumb"><img data-photo="burrito" data-n="17" alt="Burrito Bro"><span class="live">FOOD TRUCK</span><span class="rate">&#9733; 4.6</span></div><h3>Burrito Bro</h3><p>Burritos & wraps</p></a></div></main>
+</div>
+<div class="page" id="restaurants" hidden>
+<section class="hero"><h1>Restaurants</h1><p>Domino's, Subway and Green Nox. Click an offer, takeaway button or menu item.</p></section>
+<main class="block"><section class="rest"><div class="rest-head"><img data-photo="pizza" data-n="50" alt="Domino's"><div><h2>Domino's</h2><p>Pizza, sides & desserts</p><em>&#9733; 4.6</em><div class="btns"><button class="go" data-link="dominosTakeaway">Takeaway</button><button class="go alt" data-link="dominosOffers">View Offers</button></div></div></div><h3>Menu <small>(click any item to order)</small></h3><ul class="menu"><li class="menu-item" data-link="dominosTakeaway"><span><i class="veg"></i>Margherita Pizza</span><b>₹99</b></li><li class="menu-item" data-link="dominosTakeaway"><span><i class="veg"></i>Farmhouse Pizza</span><b>₹249</b></li><li class="menu-item" data-link="dominosTakeaway"><span><i class="veg"></i>Peppy Paneer Pizza</span><b>₹229</b></li><li class="menu-item" data-link="dominosTakeaway"><span><i class="veg"></i>Veg Extravaganza</span><b>₹299</b></li><li class="menu-item" data-link="dominosTakeaway"><span><i class="veg"></i>Garlic Breadsticks</span><b>₹109</b></li><li class="menu-item" data-link="dominosTakeaway"><span><i class="veg"></i>Choco Lava Cake</span><b>₹99</b></li></ul></section><section class="rest"><div class="rest-head"><img data-photo="sandwich,subway" data-n="51" alt="Subway"><div><h2>Subway</h2><p>Fresh subs, salads & wraps</p><em>&#9733; 4.5</em><div class="btns"><button class="go" data-link="subwayOrder">Order Now</button><button class="go alt" data-link="subwayOffers">View Offers</button></div></div></div><h3>Menu <small>(click any item to order)</small></h3><ul class="menu"><li class="menu-item" data-link="subwayOrder"><span><i class="veg"></i>Veggie Delite 6"</span><b>₹189</b></li><li class="menu-item" data-link="subwayOrder"><span><i class="veg"></i>Paneer Tikka Sub 6"</span><b>₹229</b></li><li class="menu-item" data-link="subwayOrder"><span><i class="veg"></i>Aloo Patty Sub 6"</span><b>₹179</b></li><li class="menu-item" data-link="subwayOrder"><span><i class="veg"></i>Corn & Peas Sub 6"</span><b>₹199</b></li><li class="menu-item" data-link="subwayOrder"><span><i class="veg"></i>Veg Salad Bowl</span><b>₹169</b></li><li class="menu-item" data-link="subwayOrder"><span><i class="veg"></i>Choco Chip Cookie</span><b>₹49</b></li></ul></section><section class="rest"><div class="rest-head"><img data-photo="cafe" data-n="52" alt="Green Nox"><div><h2>Green Nox</h2><p>Cafe, shakes & quick meals</p><em>&#9733; 4.4</em><div class="btns"><button class="go" data-link="greenNox">Find on Google</button></div></div></div><h3>Menu <small>(click any item to order)</small></h3><ul class="menu"><li class="menu-item" data-link="greenNox"><span><i class="veg"></i>Cold Coffee</span><b>₹90</b></li><li class="menu-item" data-link="greenNox"><span><i class="veg"></i>Veg Sandwich</span><b>₹80</b></li><li class="menu-item" data-link="greenNox"><span><i class="veg"></i>White Sauce Pasta</span><b>₹140</b></li><li class="menu-item" data-link="greenNox"><span><i class="veg"></i>French Fries</span><b>₹90</b></li><li class="menu-item" data-link="greenNox"><span><i class="veg"></i>Mint Mojito</span><b>₹80</b></li><li class="menu-item" data-link="greenNox"><span><i class="veg"></i>Walnut Brownie</span><b>₹70</b></li></ul></section></main>
+</div>
+<div class="page" id="gobble" hidden>
+<section class="hero"><h1>Gobble</h1><p>Thursday's mess menu: breakfast, lunch, snack and dinner.</p></section>
+<main class="block"><div class="meals"><article class="meal"><div class="fork"><svg viewBox="0 0 100 100" width="90" height="90" fill="none" stroke="#6b7a90" stroke-width="9" stroke-linecap="round"><path d="M14 8v26M26 8v26M38 8v26M14 34q0 16 12 16t12-16M26 50v42"/><ellipse cx="72" cy="28" rx="13" ry="19" fill="#6b7a90"/><path d="M72 47v45"/></svg></div><h3>Breakfast</h3><p class="time">07:30 AM - 09:30 AM</p><ul><li>Vada pav</li><li>Green Chutney</li><li>Sharda</li><li>Veg Daliya</li><li>Jam- (276 Kcal)</li><li>Brown Bread- (282 Kcal) & White Bread- (302 Kcal)</li><li>Milk- (59 Kcal) / Tea- (30 Kcal) / Coffee- (30 Kcal)</li></ul><div class="foot"><span class="day">Thursday</span></div></article><article class="meal"><div class="fork"><svg viewBox="0 0 100 100" width="90" height="90" fill="none" stroke="#6b7a90" stroke-width="9" stroke-linecap="round"><path d="M14 8v26M26 8v26M38 8v26M14 34q0 16 12 16t12-16M26 50v42"/><ellipse cx="72" cy="28" rx="13" ry="19" fill="#6b7a90"/><path d="M72 47v45"/></svg></div><h3>Lunch</h3><p class="time">12:00 PM - 03:00 PM</p><ul><li>Methi Aloo</li><li>Lauki chana dal</li><li>Amritsari chole</li><li>Onion Rice</li><li>Roti</li><li>Masala onion salad</li><li>Sweet Lassi</li><li>Sambar- (133 Kcal)</li></ul><div class="foot"><span class="day">Thursday</span></div></article><article class="meal"><div class="fork"><svg viewBox="0 0 100 100" width="90" height="90" fill="none" stroke="#6b7a90" stroke-width="9" stroke-linecap="round"><path d="M14 8v26M26 8v26M38 8v26M14 34q0 16 12 16t12-16M26 50v42"/><ellipse cx="72" cy="28" rx="13" ry="19" fill="#6b7a90"/><path d="M72 47v45"/></svg></div><h3>Snack</h3><p class="time">05:00 PM - 06:00 PM</p><ul><li>Sprouts Chaat</li><li>Coffee- (30 Kcal)</li><li>Aam Panna</li></ul><div class="foot"><span class="day">Thursday</span></div></article><article class="meal"><div class="fork"><svg viewBox="0 0 100 100" width="90" height="90" fill="none" stroke="#6b7a90" stroke-width="9" stroke-linecap="round"><path d="M14 8v26M26 8v26M38 8v26M14 34q0 16 12 16t12-16M26 50v42"/><ellipse cx="72" cy="28" rx="13" ry="19" fill="#6b7a90"/><path d="M72 47v45"/></svg></div><h3>Dinner</h3><p class="time">08:00 PM - 10:00 PM</p><ul><li>Khatta Meetha Sitafal</li><li>Palak Paneer</li><li>Yellow Moong Dal</li><li>Steamed Rice</li><li>Roti</li><li>Suji halwa</li><li>Masala Onion</li><li>Manchow Soup- (188 Kcal)</li></ul><div class="foot"><span class="day">Thursday</span></div></article></div></main>
+</div>
+<div class="page" id="login" hidden><div class="loginwrap">
+<form class="login" id="loginForm" novalidate>
+<a class="mark" href="#home">FB</a>
+<h1>Welcome to Food Bennett</h1>
+<p id="loginMsg">Enter your name and email to continue.</p>
+<label>Name<input id="uname" type="text" placeholder="Your name" required></label>
+<label>Email ID<input id="uemail" type="email" placeholder="you@example.com" required></label>
+<p class="error" id="loginErr"></p>
+<button class="btn-green" type="submit">Log in</button>
+<button class="link" type="button" id="logout" hidden>Log out</button>
+</form>
+</div></div>
+<div class="modal" id="modal" hidden><div class="box"><button class="close" id="mclose">Close</button><h2 id="mtitle"></h2><p class="msub">Click a card to see its menu (sample items)</p><ul id="mlist" class="menu"></ul></div></div>
+<footer>&copy; 2026 Food Bennett (FB) &middot; College web development project</footer>
+<script src="script.js"></script>
+</body>
+</html>
